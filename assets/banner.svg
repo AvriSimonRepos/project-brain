@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="640" height="200" role="img" aria-label="project-brain">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2722"/>
+      <stop offset="1" stop-color="#1a1714"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d97757"/>
+      <stop offset="1" stop-color="#e89a82"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="200" rx="16" fill="url(#bg)"/>
+
+  <!-- left: brain / node glyph -->
+  <g transform="translate(70,100)" stroke="url(#accent)" fill="none" stroke-width="3" stroke-linecap="round">
+    <!-- central node -->
+    <circle cx="0" cy="0" r="9" fill="url(#accent)" stroke="none"/>
+    <!-- branches -->
+    <line x1="0" y1="0" x2="-42" y2="-34"/>
+    <line x1="0" y1="0" x2="-50" y2="14"/>
+    <line x1="0" y1="0" x2="-30" y2="46"/>
+    <line x1="0" y1="0" x2="40" y2="-40"/>
+    <line x1="0" y1="0" x2="52" y2="-2"/>
+    <line x1="0" y1="0" x2="34" y2="44"/>
+    <!-- leaf nodes -->
+    <circle cx="-42" cy="-34" r="6" fill="#1a1714"/>
+    <circle cx="-50" cy="14" r="6" fill="#1a1714"/>
+    <circle cx="-30" cy="46" r="6" fill="#1a1714"/>
+    <circle cx="40" cy="-40" r="6" fill="#1a1714"/>
+    <circle cx="52" cy="-2" r="6" fill="#1a1714"/>
+    <circle cx="34" cy="44" r="6" fill="#1a1714"/>
+    <!-- secondary links between leaves -->
+    <line x1="-42" y1="-34" x2="40" y2="-40" stroke-width="1.5" opacity="0.4"/>
+    <line x1="-50" y1="14" x2="-30" y2="46" stroke-width="1.5" opacity="0.4"/>
+    <line x1="52" y1="-2" x2="34" y2="44" stroke-width="1.5" opacity="0.4"/>
+  </g>
+
+  <!-- right: wordmark -->
+  <g transform="translate(190,0)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="0" y="92" font-size="40" font-weight="700" fill="#f5f2ee">project<tspan fill="url(#accent)">-brain</tspan></text>
+    <text x="2" y="126" font-size="17" fill="#b8afa4">persistent context for any ongoing project</text>
+    <text x="2" y="156" font-size="14" fill="#8a8178">brain/ &#183; status &#183; decisions &#183; blockers &#183; daily notes</text>
+  </g>
+</svg>

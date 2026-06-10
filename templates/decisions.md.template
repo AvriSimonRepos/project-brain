@@ -1,0 +1,17 @@
+# Decision Log — {{PROJECT_NAME}}
+
+Running log of decisions made. Append new entries at the top. Don't delete old ones — they're context for future choices.
+
+---
+
+<!--
+Example entry — delete and replace:
+
+### 2026-01-15 — Use FastAPI for the API layer
+- **Context:** Need a Python API framework for the new service.
+- **Decision:** FastAPI.
+- **Alternatives:** Flask (less typed), Django (heavier).
+- **Why:** Type hints, async, auto-generated OpenAPI docs.
+- **Trade-off:** Smaller ecosystem than Flask.
+
+-->

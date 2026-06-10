@@ -1,0 +1,26 @@
+# {{PROJECT_NAME}}
+
+This project uses the `project-brain` skill for persistent context. When working in this folder:
+
+## Read-first protocol
+
+Always read `brain/status.md` and the most recent file in `brain/daily/` before responding to any project-related question. Read other brain files (`decisions.md`, `key_facts.md`, `blockers.md`, `work_log.md`) when relevant to what's being asked. Do not bulk-load everything.
+
+## Update protocol
+
+At the end of any working session, append to today's daily note (`brain/daily/YYYY-MM-DD.md`). Bubble any new decisions to `brain/decisions.md`, any new blockers to `brain/blockers.md`, and update `brain/status.md` if the project's overall state shifted.
+
+## Working preferences
+
+- Windows / CMD environment.
+- Step-by-step instructions, one step at a time.
+- Ask clarifying questions when unsure (target ~95% confidence before acting).
+- File paths in Windows style (`C:\...`).
+
+## Security
+
+Never store credentials, API keys, passwords, or any secrets in any brain file. Brain files are plain text and may be committed to version control.
+
+## More
+
+For full skill behavior, see `project-brain` skill documentation.

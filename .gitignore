@@ -1,0 +1,9 @@
+# Project brain instance data (not part of the skill)
+brain/
+
+# Backups
+*.bak
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db

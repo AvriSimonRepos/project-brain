@@ -1,0 +1,19 @@
+# Blockers & Open Questions — {{PROJECT_NAME}}
+
+Active items waiting on someone or something. Append new ones at the top. Strike-through resolved ones with date, then archive after ~2 weeks.
+
+---
+
+## Active
+
+<!--
+Example:
+- **[2026-01-15]** Waiting on legal review of NDA — sent to counsel 2026-01-12.
+- **[2026-01-10]** Open question: do we need SOC 2 for the enterprise tier?
+-->
+
+## Recently resolved
+
+<!--
+~~- [2026-01-08] CFO sign-off on Q1 budget~~ — Resolved 2026-01-12.
+-->

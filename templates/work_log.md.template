@@ -1,0 +1,15 @@
+# Work Log — {{PROJECT_NAME}}
+
+Major completed work, roughly weekly cadence. Daily-level detail goes in `daily/`.
+
+---
+
+## {{YEAR_MONTH}}
+
+<!--
+Example:
+### Week of 2026-01-12
+- Shipped v0.3 of the landing page.
+- Closed Acme as design partner #2.
+- Decided on FastAPI for the backend (see decisions.md).
+-->
